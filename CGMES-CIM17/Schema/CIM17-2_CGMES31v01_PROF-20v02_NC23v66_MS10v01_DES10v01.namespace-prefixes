@@ -1,8 +1,8 @@
 #
 # This is a namespace prefixes to namespace mappings file. By 
-# convention a namespace mapping file must be named the same as the 
+# convention a namespace prefixes mapping file must be named the same as the 
 # schema file used for the project under the ..\Schema directory but 
-# with the *.namespaces file extension. For example:
+# with the *.namespace-prefixes file extension. For example:
 #
 # C:\
 # ├── CDPSM-CIM17
@@ -38,7 +38,7 @@
 # This helps communicate to end users which prefix an attribute, for
 # example, is defined in.
 #
-# Important notes on the <stereotype>=<namespace> mappings below:
+# Important notes on the <prefix>=<namespace> mappings below:
 #
 # PREFIXES & NAMESPACES:
 # Both W3C namespaces and prefixes are case-sensitive. Both namespace 

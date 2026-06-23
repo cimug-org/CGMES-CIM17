@@ -27,6 +27,7 @@
     xmlns:uml="http://langdale.com.au/2005/UML#"
     xmlns="http://ucaiug.org/ns/CGMES/CoreEquipment-EU/3.0#"
     xmlns:dct="http://purl.org/dc/terms/#"
+    xmlns:ciminf="http://iec.ch/TC57/CIM100/Informative#"
     xmlns:dc="http://purl.org/dc/elements/1.1/"
     xmlns:adms="http://www.w3.org/ns/adms#"
     xmlns:euvoc="http://publications.europa.eu/ontology/euvoc#"
@@ -39,7 +40,6 @@
     xmlns:sh="http://www.w3.org/ns/shacl#"
     xmlns:dcat="http://www.w3.org/ns/dcat#"
     xmlns:prof="http://www.w3.org/ns/dx/prof/#"
-    xmlns:entsoe="http://entsoe.eu/CIM/SchemaExtension/3/1#"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
   xml:base="http://ucaiug.org/ns/CGMES/CoreEquipment-EU/3.0" > 
   <rdf:Description rdf:nodeID="Xd2X370c2803Xa3X1925e738e68Xa3X-7e32">
