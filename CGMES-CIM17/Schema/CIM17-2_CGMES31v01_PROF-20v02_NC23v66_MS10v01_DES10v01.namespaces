@@ -32,7 +32,7 @@
 # These mapping files are intended to be used with EA project files
 # such as .eap, .qea, and .feap files. They are particularly useful 
 # for European/CGMES UML models where specific stereotypes are used
-# represent different namespaced extensions. In such cases (or if 
+# to represent different namespaced extensions. In such cases (or if 
 # using this approach for your own extensions modeling) including
 # this simple file along with your model will minimize or eliminate
 # the amount of preparatory work needed to be made to the UML model 
@@ -59,8 +59,8 @@
 #    for a stereotype on the package containing the class.
 #
 # 4. Finally, if a stereotype is not specified on the containing
-#    package than CIMTool will walk up the package hierarchy until 
-#    it finds a stereotype. If one is not found then the class will
+#    package then CIMTool will walk up the package hierarchy until 
+#    it finds a stereotype. If one is not found then the attribute will
 #    be assigned the namespace of CIM schema used by the project 
 #    e.g. http://iec.ch/TC57/CIM100#
 #
@@ -75,7 +75,7 @@
 #    containing the class.
 #
 # 3. Finally, if a stereotype is not specified on the containing
-#    package than CIMTool will walk up the package hierarchy until 
+#    package then CIMTool will walk up the package hierarchy until 
 #    it finds a stereotype. If one is not found then the class will
 #    be assigned the namespace of CIM schema used by the project 
 #    e.g. http://iec.ch/TC57/CIM100#
@@ -143,4 +143,6 @@ skos=http://www.w3.org/2004/02/skos/core#
 sh=http://www.w3.org/ns/shacl#
 xsd=http://www.w3.org/2001/XMLSchema#
 Informative=http://iec.ch/TC57/CIM100/Informative#
+
+
 
