@@ -675,11 +675,6 @@
     <owl:allValuesFrom rdf:nodeID="XVsConverter.delta_property"/>
     <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#VsConverter.delta"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="XVsConverter.uf_min_cardinality">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:minCardinality>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#VsConverter.uf"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="Xd2X7298ab3eXa3X15693cd04bcXa3X-7ffa">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
     <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:minCardinality>
@@ -978,7 +973,6 @@
     <rdfs:label xml:lang="en">VsConverter</rdfs:label>
     <rdfs:subClassOf rdf:nodeID="XVsConverter.delta_min_cardinality"/>
     <rdfs:subClassOf rdf:nodeID="XVsConverter.delta_property_restriction"/>
-    <rdfs:subClassOf rdf:nodeID="XVsConverter.uf_min_cardinality"/>
     <rdfs:subClassOf rdf:nodeID="Xd2X7298ab3eXa3X15693cd04bcXa3X-7ffa"/>
     <rdfs:subClassOf rdf:nodeID="Xd2X7298ab3eXa3X15693cd04bcXa3X-7ffb"/>
     <rdfs:subClassOf rdf:resource="http://iec.ch/TC57/CIM100#VsConverter"/>

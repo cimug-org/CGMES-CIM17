@@ -1043,11 +1043,6 @@
     <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:minCardinality>
     <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#ShuntCompensator.reactivePerSection"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-6eb0">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:maxCardinality>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/2010/CIM-schema-cim15#SynchronousMachine.GeneratingUnit"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-6ec3">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
     <owl:allValuesFrom rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-6ec4"/>
@@ -2335,7 +2330,6 @@
     <rdfs:subClassOf rdf:nodeID="X13Xa780c04Xa3X1430c9fe4feXa3X-d4f"/>
     <rdfs:subClassOf rdf:nodeID="X13Xa780c04Xa3X1430c9fe4feXa3X-d51"/>
     <rdfs:subClassOf rdf:nodeID="X13Xa780c04Xa3X1430c9fe4feXa3X-d52"/>
-    <rdfs:subClassOf rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-6eb0"/>
     <rdfs:subClassOf rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-6ec3"/>
     <rdfs:subClassOf rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-6f34"/>
     <rdfs:subClassOf rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-7003"/>
