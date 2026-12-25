@@ -170,9 +170,6 @@
     <rdfs:label>maxAllowedTargetValue</rdfs:label>
     <owl:equivalentClass rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="X53X5544b66Xa3X18a09a9ca01Xa3X-7fed">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="X53X5544b66Xa3X18a09a9ca01Xa3X-7fee">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
     <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:minCardinality>
@@ -325,68 +322,6 @@
     <owl:allValuesFrom rdf:nodeID="XACDCTerminal.connected_property"/>
     <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#ACDCTerminal.connected"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="XActivePower.multiplier_property">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>multiplier</rdfs:label>
-    <rdfs:subClassOf rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XActivePower.multiplier_property_restriction">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:allValuesFrom rdf:nodeID="XActivePower.multiplier_property"/>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#ActivePower.multiplier"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XActivePower.unit_property">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>unit</rdfs:label>
-    <rdfs:subClassOf rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XActivePower.unit_property_restriction">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:allValuesFrom rdf:nodeID="XActivePower.unit_property"/>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#ActivePower.unit"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XActivePower.value_property">
-    <uml:hasStereotype rdf:resource="http://langdale.com.au/2005/UML#attribute"/>
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
-    <rdfs:label>value</rdfs:label>
-    <owl:equivalentClass rdf:resource="http://iec.ch/TC57/CIM100#Float"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XActivePower.value_property_restriction">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:allValuesFrom rdf:nodeID="XActivePower.value_property"/>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#ActivePower.value"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XAngleDegrees.multiplier_property">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>multiplier</rdfs:label>
-    <rdfs:subClassOf rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XAngleDegrees.multiplier_property_restriction">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:allValuesFrom rdf:nodeID="XAngleDegrees.multiplier_property"/>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#AngleDegrees.multiplier"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XAngleDegrees.unit_property">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>unit</rdfs:label>
-    <rdfs:subClassOf rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XAngleDegrees.unit_property_restriction">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:allValuesFrom rdf:nodeID="XAngleDegrees.unit_property"/>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#AngleDegrees.unit"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XAngleDegrees.value_property">
-    <uml:hasStereotype rdf:resource="http://langdale.com.au/2005/UML#attribute"/>
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
-    <rdfs:label>value</rdfs:label>
-    <owl:equivalentClass rdf:resource="http://iec.ch/TC57/CIM100#Float"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XAngleDegrees.value_property_restriction">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:allValuesFrom rdf:nodeID="XAngleDegrees.value_property"/>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#AngleDegrees.value"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="XAsynchronousMachine.asynchronousMachineType_min_cardinality">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
     <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:minCardinality>
@@ -525,37 +460,6 @@
   <rdf:Description rdf:nodeID="XCsPpccControlKind.dcVoltage">
     <rdf:first rdf:resource="http://iec.ch/TC57/CIM100#CsPpccControlKind.dcVoltage"/>
     <rdf:rest rdf:nodeID="XCsPpccControlKind.dcCurrent"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XCurrentFlow.multiplier_property">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>multiplier</rdfs:label>
-    <rdfs:subClassOf rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XCurrentFlow.multiplier_property_restriction">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:allValuesFrom rdf:nodeID="XCurrentFlow.multiplier_property"/>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#CurrentFlow.multiplier"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XCurrentFlow.unit_property">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>unit</rdfs:label>
-    <rdfs:subClassOf rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XCurrentFlow.unit_property_restriction">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:allValuesFrom rdf:nodeID="XCurrentFlow.unit_property"/>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#CurrentFlow.unit"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XCurrentFlow.value_property">
-    <uml:hasStereotype rdf:resource="http://langdale.com.au/2005/UML#attribute"/>
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
-    <rdfs:label>value</rdfs:label>
-    <owl:equivalentClass rdf:resource="http://iec.ch/TC57/CIM100#Float"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XCurrentFlow.value_property_restriction">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:allValuesFrom rdf:nodeID="XCurrentFlow.value_property"/>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#CurrentFlow.value"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="XEnergyConsumer.p_min_cardinality">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
@@ -739,99 +643,6 @@
     <owl:allValuesFrom rdf:nodeID="XGeneratingUnit.normalPF_property"/>
     <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#GeneratingUnit.normalPF"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="XPU.multiplier_property">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>multiplier</rdfs:label>
-    <rdfs:subClassOf rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XPU.multiplier_property_restriction">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:allValuesFrom rdf:nodeID="XPU.multiplier_property"/>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#PU.multiplier"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XPU.unit_property">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>unit</rdfs:label>
-    <rdfs:subClassOf rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XPU.unit_property_restriction">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:allValuesFrom rdf:nodeID="XPU.unit_property"/>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#PU.unit"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XPU.value_property">
-    <uml:hasStereotype rdf:resource="http://langdale.com.au/2005/UML#attribute"/>
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
-    <rdfs:label>value</rdfs:label>
-    <owl:equivalentClass rdf:resource="http://iec.ch/TC57/CIM100#Float"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XPU.value_property_restriction">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:allValuesFrom rdf:nodeID="XPU.value_property"/>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#PU.value"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XPerCent.multiplier_property">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>multiplier</rdfs:label>
-    <rdfs:subClassOf rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XPerCent.multiplier_property_restriction">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:allValuesFrom rdf:nodeID="XPerCent.multiplier_property"/>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#PerCent.multiplier"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XPerCent.unit_property">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>unit</rdfs:label>
-    <rdfs:subClassOf rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XPerCent.unit_property_restriction">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:allValuesFrom rdf:nodeID="XPerCent.unit_property"/>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#PerCent.unit"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XPerCent.value_property">
-    <uml:hasStereotype rdf:resource="http://langdale.com.au/2005/UML#attribute"/>
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
-    <rdfs:label>value</rdfs:label>
-    <owl:equivalentClass rdf:resource="http://iec.ch/TC57/CIM100#Float"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XPerCent.value_property_restriction">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:allValuesFrom rdf:nodeID="XPerCent.value_property"/>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#PerCent.value"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XReactivePower.multiplier_property">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>multiplier</rdfs:label>
-    <rdfs:subClassOf rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XReactivePower.multiplier_property_restriction">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:allValuesFrom rdf:nodeID="XReactivePower.multiplier_property"/>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#ReactivePower.multiplier"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XReactivePower.unit_property">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>unit</rdfs:label>
-    <rdfs:subClassOf rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XReactivePower.unit_property_restriction">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:allValuesFrom rdf:nodeID="XReactivePower.unit_property"/>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#ReactivePower.unit"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XReactivePower.value_property">
-    <uml:hasStereotype rdf:resource="http://langdale.com.au/2005/UML#attribute"/>
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
-    <rdfs:label>value</rdfs:label>
-    <owl:equivalentClass rdf:resource="http://iec.ch/TC57/CIM100#Float"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XReactivePower.value_property_restriction">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:allValuesFrom rdf:nodeID="XReactivePower.value_property"/>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#ReactivePower.value"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="XRegulatingCondEq.controlEnabled_min_cardinality">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
     <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:minCardinality>
@@ -924,37 +735,6 @@
     <owl:allValuesFrom rdf:nodeID="XRegulatingControl.targetValue_property"/>
     <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#RegulatingControl.targetValue"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="XResistance.multiplier_property">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>multiplier</rdfs:label>
-    <rdfs:subClassOf rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XResistance.multiplier_property_restriction">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:allValuesFrom rdf:nodeID="XResistance.multiplier_property"/>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#Resistance.multiplier"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XResistance.unit_property">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>unit</rdfs:label>
-    <rdfs:subClassOf rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XResistance.unit_property_restriction">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:allValuesFrom rdf:nodeID="XResistance.unit_property"/>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#Resistance.unit"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XResistance.value_property">
-    <uml:hasStereotype rdf:resource="http://langdale.com.au/2005/UML#attribute"/>
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
-    <rdfs:label>value</rdfs:label>
-    <owl:equivalentClass rdf:resource="http://iec.ch/TC57/CIM100#Float"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XResistance.value_property_restriction">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:allValuesFrom rdf:nodeID="XResistance.value_property"/>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#Resistance.value"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="XRotatingMachine.p_min_cardinality">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
     <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:minCardinality>
@@ -1002,22 +782,6 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
     <owl:allValuesFrom rdf:nodeID="XShuntCompensator.sections_property"/>
     <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#ShuntCompensator.sections"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XSimple_Float.value_min_cardinality">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:minCardinality>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#Simple_Float.value"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XSimple_Float.value_property">
-    <uml:hasStereotype rdf:resource="http://langdale.com.au/2005/UML#attribute"/>
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
-    <rdfs:label>value</rdfs:label>
-    <owl:equivalentClass rdf:resource="http://iec.ch/TC57/CIM100#Float"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XSimple_Float.value_property_restriction">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:allValuesFrom rdf:nodeID="XSimple_Float.value_property"/>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#Simple_Float.value"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="XStaticVarCompensator.q_min_cardinality">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
@@ -1127,37 +891,6 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
     <owl:allValuesFrom rdf:nodeID="XTapChanger.step_property"/>
     <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#TapChanger.step"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XVoltage.multiplier_property">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>multiplier</rdfs:label>
-    <rdfs:subClassOf rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XVoltage.multiplier_property_restriction">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:allValuesFrom rdf:nodeID="XVoltage.multiplier_property"/>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#Voltage.multiplier"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XVoltage.unit_property">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>unit</rdfs:label>
-    <rdfs:subClassOf rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XVoltage.unit_property_restriction">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:allValuesFrom rdf:nodeID="XVoltage.unit_property"/>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#Voltage.unit"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XVoltage.value_property">
-    <uml:hasStereotype rdf:resource="http://langdale.com.au/2005/UML#attribute"/>
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
-    <rdfs:label>value</rdfs:label>
-    <owl:equivalentClass rdf:resource="http://iec.ch/TC57/CIM100#Float"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="XVoltage.value_property_restriction">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:allValuesFrom rdf:nodeID="XVoltage.value_property"/>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#Voltage.value"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="XVsConverter.droopCompensation_property">
     <uml:hasStereotype rdf:resource="http://langdale.com.au/2005/UML#attribute"/>

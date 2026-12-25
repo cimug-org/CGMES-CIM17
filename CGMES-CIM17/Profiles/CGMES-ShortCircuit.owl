@@ -67,11 +67,6 @@
     <rdfs:label>b0</rdfs:label>
     <owl:equivalentClass rdf:resource="http://iec.ch/TC57/2010/CIM-schema-cim15#Susceptance"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="X13X4e3dabfXa3X12e7354b6f5Xa3X-7365">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:minCardinality>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/2010/CIM-schema-cim15#PhaseTapChangerNonLinear.xMedian"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="X13Xa780c04Xa3X1430c9fe4feXa3X-123d">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
     <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:minCardinality>
@@ -1023,26 +1018,6 @@
     <rdfs:label>r0</rdfs:label>
     <owl:equivalentClass rdf:resource="http://iec.ch/TC57/CIM100#Resistance"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-6e48">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:maxCardinality>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#TapChanger.RegulatingControl"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-6e52">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:maxCardinality>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/2010/CIM-schema-cim15#Season.name"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-6e53">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:minCardinality>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/2010/CIM-schema-cim15#Season.name"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-6e5e">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:minCardinality>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#ShuntCompensator.reactivePerSection"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-6ec3">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
     <owl:allValuesFrom rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-6ec4"/>
@@ -1052,11 +1027,6 @@
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
     <rdfs:label>r2</rdfs:label>
     <owl:equivalentClass rdf:resource="http://iec.ch/TC57/CIM100#Resistance"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-6ee4">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:minCardinality>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/2010/CIM-schema-cim15#Terminal.sequenceNumber"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-6eff">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
@@ -1079,11 +1049,6 @@
     <rdfs:label>First_Terminal</rdfs:label>
     <rdfs:subClassOf rdf:resource="http://iec.ch/TC57/CIM100#Terminal"/>
     <owl:unionOf rdf:nodeID="X33X341e70aXa3X144b3073503Xa3X-7530"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-6f10">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:minCardinality>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#PhaseTapChanger.stepPhaseShiftIncrement"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-6f1f">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
@@ -1160,21 +1125,6 @@
     <rdfs:label>x0</rdfs:label>
     <owl:equivalentClass rdf:resource="http://iec.ch/TC57/CIM100#Reactance"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-6fcb">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:maxCardinality>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#RatioTapChanger.TransformerWinding"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-6fcc">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:minCardinality>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#RatioTapChanger.TransformerWinding"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-6fe6">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:maxCardinality>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#PhaseTapChanger.phaseTapChangerType"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-6ff8">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
     <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:maxCardinality>
@@ -1206,21 +1156,6 @@
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
     <rdfs:label>r</rdfs:label>
     <owl:equivalentClass rdf:resource="http://iec.ch/TC57/CIM100#Resistance"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-7007">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:minCardinality>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/2010/CIM-schema-cim15#ShuntCompensator.gPerSection"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-7022">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:minCardinality>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#LoadBreakSwitch.ratedCurrent"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-702c">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:minCardinality>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/2010/CIM-schema-cim15#ShuntCompensator.bPerSection"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-7035">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
@@ -1262,16 +1197,6 @@
     <rdfs:label>distance11</rdfs:label>
     <owl:equivalentClass rdf:resource="http://iec.ch/TC57/CIM100#Length"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-7052">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:maxCardinality>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#PhaseTapChanger.TransformerWinding"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-7053">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:minCardinality>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#PhaseTapChanger.TransformerWinding"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-7056">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
     <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:minCardinality>
@@ -1312,11 +1237,6 @@
     <rdfs:label>g0ch</rdfs:label>
     <owl:equivalentClass rdf:resource="http://iec.ch/TC57/CIM100#Conductance"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-707b">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:minCardinality>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#OperationalLimit.type"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-707e">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
     <owl:allValuesFrom rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-707f"/>
@@ -1341,16 +1261,6 @@
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
     <rdfs:label>g0ch</rdfs:label>
     <owl:equivalentClass rdf:resource="http://iec.ch/TC57/CIM100#Conductance"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-70a8">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:maxCardinality>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#Measurement.Unit"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="X13Xdc20f33Xa3X128cae1a757Xa3X-70a9">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:minCardinality>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/CIM100#Measurement.Unit"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="X33X341e70aXa3X144b3073503Xa3X-752f">
     <rdf:first rdf:resource="#Terminal"/>
@@ -1492,11 +1402,6 @@
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
     <rdfs:label>mRID</rdfs:label>
     <owl:equivalentClass rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Xd2X599c4ea6Xa3X1308f8417bfXa3X-6824">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</owl:minCardinality>
-    <owl:onProperty rdf:resource="http://iec.ch/TC57/2010/CIM-schema-cim15#RotatingMachine.parametersFormType"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="Xd2X62d7e353Xa3X1302305fd75Xa3X-7c0e">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
